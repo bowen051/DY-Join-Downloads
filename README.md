@@ -1,29 +1,20 @@
-# 毒药爆款工作台 · 一键接入 DY 1.6.3 修订版（v1.6.4）
+# 毒药爆款工作台 1.6.9 和同步助手 1.1.11
 
-供保留原工作台安装目录的老用户使用。下载无需登录，也不需要安装 Git。
+新用户下载对应的完整包，解压到可写目录，从文件夹内启动。使用管理员发放的激活码。下载无需登录 GitHub。
 
-- [Windows x64 下载 ZIP](https://github.com/bowen051/DY-Join-Downloads/releases/latest/download/DY-Join-Windows.zip)
-- [macOS 下载 ZIP（Apple Silicon 和 Intel）](https://github.com/bowen051/DY-Join-Downloads/releases/latest/download/DY-Join-macOS.zip)
+- [Windows x64 完整包](https://github.com/bowen051/DY-Join-Downloads/releases/latest/download/DY-Workbench-Windows.zip)
+- [macOS 完整包，支持 Apple Silicon 和 Intel](https://github.com/bowen051/DY-Join-Downloads/releases/latest/download/DY-Workbench-macOS.zip)
+- [Chrome / Edge 独立同步助手](https://github.com/bowen051/DY-Join-Downloads/releases/latest/download/DY-Sync-Extension.zip)
+- [SHA-256 文件校验值](https://github.com/bowen051/DY-Join-Downloads/releases/latest/download/SHA256SUMS.txt)
 
-本次修订会重新核对授权状态，遇到断网可联网后重试。若内置插件目录多出文件，同步会暂停。请先保留原有资料，核对目录后再试。
+## 已安装用户
 
-## 使用方法
+保留原安装目录和 data。已获批的永久授权和原本机永久使用资格继续有效。免码接入和新申请已停用，请勿运行历史版本中的 DY-Join 工具。未接入在线更新的设备请先联系管理员领取激活码。
 
-1. 保存工作，退出原工作台服务。仅关闭浏览器标签页无法停止服务。
-2. 解压对应的 ZIP，打开一键接入工具，确认原安装路径。若需要选择文件夹，请选包含 `data`、`runtime` 和启动脚本的目录。
-3. 工具备份后升级至 1.6.4。符合条件的老用户会自动提交永久在线更新申请。看到等待审核提示后即可从原目录启动。管理员通过后重启工作台检查后续更新。
+已接入 DY 的 1.6.8 用户请保存工作，退出原工作台服务，使用原启动脚本更新。关闭启动更新的用户可在退出后运行原目录里的「检查并自动更新」。无需重装。
 
-### 独立插件自动识别
+从 1.6.9 更新至后续版本时，可在工作台设置中检查更新并点击「立即更新」。程序会校验更新包、备份数据库并重启，启动检查失败将恢复原程序。请等待操作完成并保持启动窗口开启。
 
-工具在本机检查 Chrome 和 Edge 标准用户目录里已启用的扩展路径。检测到唯一匹配的原版同步助手时，先备份，再原地更新到 1.1.6 并绑定。已安装工作台 1.6.4 的老用户也可以运行一次来补绑定，无需重装。已有绑定优先保留。多份插件、非标准路径或文件有改动时，工具不会猜测，可从工作台设置手动绑定。不会上传浏览器配置或修改浏览器设置。
+## 浏览器同步助手
 
-1.1.1 及以上兼容插件在空闲时自动重载。1.1.0 及更早版本首次可能需要在扩展管理页点一次重新加载。后续请开启工作台的启动时自动更新。
-
-下载链接不提供激活码。申请使用安装凭据、平台和版本信息。请保管好原目录和本机备份，勿向他人发送。若申请时断网，联网后重试即可。工具内置的升级包经过 DY 签名校验。外层应用未使用商业代码签名，Mac 未做 Apple 公证。如系统阻止运行，请联系发布者核对，勿关闭系统保护。
-
-## ZIP 校验值（SHA-256）
-
-| 平台 | SHA-256 |
-| --- | --- |
-| Windows | `b78117d24ad163dcfa65695fa0644891415be38bf59c98453b182a2dfc13e3a9` |
-| macOS | `f4531b620a70c3bad6bc2130bd359c81c8302deccdffa00b2573a7059050bc81` |
+完整包内含 browser-extension，首次使用在 Chrome 或 Edge 扩展管理页开启开发者模式，加载已解压的插件文件夹。如使用独立版本，解压到固定目录后在工作台设置中确认绑定。已绑定的官方插件随工作台同步，任务结束并关闭插件弹窗后等待自动重载。旧页面可能需要刷新。
